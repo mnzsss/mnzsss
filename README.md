@@ -1,5 +1,3 @@
-<img src="https://mnzs.dev/menezes-128.png" alt="Pixel art bust of Menezes" width="64" height="64" align="left">
-
 **Menezes · Software Engineer**
 
 User-focused products and solutions, accessible and fast: interfaces, AI agents, design systems and tools for developers.
