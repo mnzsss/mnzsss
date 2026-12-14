@@ -12,7 +12,7 @@ Posts are written in Portuguese; the ones with an English version link to it.
 
 <!-- BLOG:START -->
 - [Um agente de código que abriu ~44% dos PRs de um repositório](https://mnzs.dev/blog/um-agente-de-codigo-que-abriu-44-dos-prs-de-um-repositorio/)
-- [Construindo minha própria ferramenta para agentes de AI](https://mnzs.dev/blog/construindo-minha-propria-ferramenta-para-agentes-de-ai/)
+- [Construindo minha própria ferramenta para agentes de AI](https://mnzs.dev/en/blog/construindo-minha-propria-ferramenta-para-agentes-de-ai/)
 <!-- BLOG:END -->
 
 ### Languages & tools
